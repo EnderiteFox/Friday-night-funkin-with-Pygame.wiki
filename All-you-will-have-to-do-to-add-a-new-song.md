@@ -1,7 +1,7 @@
 To add a new song, you will have many elements to add and configure
 
 Before playing the song, you will have to:
-- Add the song's background
+- [Add the song's background](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-add-a-background)
 - Add the characters
 - Edit the characters offset
 - Add the song
