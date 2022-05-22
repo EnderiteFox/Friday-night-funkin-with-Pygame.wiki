@@ -7,4 +7,5 @@ This page will contain links to the different guides for modding the game, addin
 - [How to add note skins](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-add-note-skins)
 - [How to use the offset editor](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-use-the-offset-editor)
 - [How to create and use the songData.json file](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-create-and-use-the-songData.json-file)
+- [How to use simple modcharts](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-use-simple-modcharts)
 - [How to use complex modcharts](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-use-complex-modcharts)
