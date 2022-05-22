@@ -5,5 +5,5 @@ Before playing the song, you will have to:
 - [Add the characters](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-add-a-character)
 - [Edit the characters offset](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-use-the-offset-editor)
 - [Add the song](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-add-a-song)
-- Configure the song, characters and background using the songData.json file
+- [Configure the song, characters and background using the songData.json file](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-create-and-use-the-songData.json-file)
 - Make modcharts if needed
