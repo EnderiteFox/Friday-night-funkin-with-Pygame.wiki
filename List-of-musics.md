@@ -1,63 +1,63 @@
 Here is a list of musics that are in the game, sorted by mod
 
-_**Vs Camellia:**_
+# _**Vs Camellia:**_
 - Quaoar
 - Crystallised
 - Nacreous snowmelt
 - Ghost
 - Ghoul
 
-_**Friday Night Incident:**_
+# _**Friday Night Incident:**_
 - Aurora
 - Reminisce
 - Rainbow trololo
 
-_**Vs Retrospecter:**_
+# _**Vs Retrospecter:**_
 - Satisfracture
 - Ectospasm
 
-_**Vs Sonic.exe:**_
+# _**Vs Sonic.exe:**_
 - You can't run
 - Endless
 - Black sun
 - Sunshine
 
-_**A Mic Of Time:**_
+# _**A Mic Of Time:**_
 - Sorrow
 - Absent
 
-_**Hypno's Lullaby:**_
+# _**Hypno's Lullaby:**_
 - Left unchecked
 - Monochrome
 
-_**Entity:**_
+# _**Entity:**_
 - Parasite
 
-_**Vs Bob:**_
+# _**Vs Bob:**_
 - Run
 - Trouble
 
-_**Vs QT:**_
+# _**Vs QT:**_
 - Censory overload
 
-_**Vs Tricky:**_
+# _**Vs Tricky:**_
 - Hellclown (not working)
 - Expurgation
 
-_**Vs Whitty:**_
+# _**Vs Whitty:**_
 - Ballistic
 - Ballistic HQ
 
-_**Funky Friday celebration mod:**_
+# _**Funky Friday celebration mod:**_
 - Chartering
 - Sussy Wussy
 
-_**Indie Cross:**_
+# _**Indie Cross:**_
 - Last reel
 - Nightmare run
 - Burning in hell
 
-_**Funkin' at Freddy's**_
+# _**Funkin' at Freddy's**_
 - Power outage
 
 
