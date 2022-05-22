@@ -5,3 +5,4 @@ This page will contain links to the different guides for modding the game, addin
 - [How to add a character](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-add-a-character)
 - [How to add a background](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-add-a-background)
 - [How to add note skins](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-add-note-skins)
+- [How to use the offset editor](https://github.com/EndersteveGamer/Friday-night-funkin-with-Pygame/wiki/How-to-use-the-offset-editor)
