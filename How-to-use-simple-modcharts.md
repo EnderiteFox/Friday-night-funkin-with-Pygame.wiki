@@ -23,23 +23,30 @@ Parameters:
   - _**"characterAlphaChange":**_  
 This changes the alpha of the character of a side, with a linear transition from the start value to the end value. It uses the same parameters as the "arrowAlphaChange" action
 
-  - _**"characterLoading":**_
+  - _**"characterLoading":**_  
 This defines the characters that are loaded at the beginning of the song. This is used with the "changeCharacter" action, as characters that are not loaded can't be changed
 Parameters:
     - "name": the name of the character that you want to load
     - "player": the position where the character will be when changed to replace one of the characters. 1 for the opponent and 2 for the player
 
-  - _**"changeCharacter":**_
+  - _**"changeCharacter":**_  
 This changes one of the characters of the game to an other one. The character have to be loaded first with the "characterLoading" action
 Parameters:
     - "name": the name of the character you want to replace one of the characters with
     - "player": the position where the character will be. 1 for the opponent and 2 for the player
     - "pos": the time in milliseconds where the character is changed
 
+  - _**"arrowTextureLoading":**_  
+Not implemented yet, will be used to load arrow textures to change mid-game or special arrows
+
+  - _**"changeArrowTexture":**_  
+Not implemented yet, will be used to change the arrow textures
+
 - ### _**Conditions:**_
 These are only executed when the specified condition is met, and executes the specified actions recursively (like if it contained a little modchart inside, that can contain other conditions which contains conditions etc...)  
 ### _**List of conditions:**_  
-  - None yet
+  - _**"Organiser":**_  
+Not implemented yet, a condition that will be always True, to organise your modchart
 
 
 Tip: To know the timings for positions in time of your actions, press spacebar in-game for debug info. It will print in the console (cmd for the exe version of the game) the position in time (in milliseconds) of when you pressed spacebar
