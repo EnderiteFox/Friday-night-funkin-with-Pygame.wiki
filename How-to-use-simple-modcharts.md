@@ -37,16 +37,31 @@ Parameters:
     - "pos": the time in milliseconds where the character is changed
 
   - _**"arrowTextureLoading":**_  
-Not implemented yet, will be used to load arrow textures to change mid-game or special arrows
+Is used to load arrow textures that will be used in the song to change mid-game or special arrows.  
+Note: There is always 3 special textures that you shouldn't use as your loaded name: "Main", "Player" and "Opponent"  
+"Main" is the main texture, the one that is selected in the options by the player  
+"Player" and "Opponent" are the textures currently used for the player and opponent side  
+Parameters:
+    - "loadedName": the name the texture will have once loaded (the name you enter to select the texture)
+    - "textureName": the name of the texture to load
 
   - _**"changeArrowTexture":**_  
-Not implemented yet, will be used to change the arrow textures
+Is used to change the arrow textures mid-game.  
+Note: There is always 3 special textures that you shouldn't use as your loaded name: "Main", "Player" and "Opponent"  
+"Main" is the main texture, the one that is selected in the options by the player  
+"Player" and "Opponent" are the textures currently used for the player and opponent side  
+Parameters:  
+    - "player": the number of the side that is affected by the change. 1 for the opponent's side and 2 for the player's side
+    - "name": the name of the texture that will replace the previous one. This is the same name as the "loadedName" parameter of the "arrowTextureLoading" action
+    - "pos": the time in milliseconds where the arrow texture is changed
 
 - ### _**Conditions:**_
 These are only executed when the specified condition is met, and executes the specified actions recursively (like if it contained a little modchart inside, that can contain other conditions which contains conditions etc...)  
 ### _**List of conditions:**_  
   - _**"Organiser":**_  
-Not implemented yet, a condition that will be always True, to organise your modchart
+This is a condition that is always True, to organise your modchart
+Parameters:
+    - "modchart": the elements of the modchart that are executed. These work exactly the same as the main modchart
 
 
 Tip: To know the timings for positions in time of your actions, press spacebar in-game for debug info. It will print in the console (cmd for the exe version of the game) the position in time (in milliseconds) of when you pressed spacebar
