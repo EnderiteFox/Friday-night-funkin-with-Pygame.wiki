@@ -60,10 +60,10 @@ Here is a list of musics that are in the game, sorted by mod
 # _**Funkin' at Freddy's**_
 - Power outage
 
-# _**Vs Impostor Black Betrayal
+# _**Vs Impostor Black Betrayal**_
 - Unhinged (Coming in 1.8.1)
 
-# _**FNF Trepidation
+# _**FNF Trepidation**_
 - Uncertain demise (Coming in 1.8.1)
 - No head red (Coming in 1.8.1)
 
