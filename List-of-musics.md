@@ -61,11 +61,11 @@ Here is a list of musics that are in the game, sorted by mod
 - Power outage
 
 # _**Vs Impostor Black Betrayal**_
-- Unhinged (Coming in 1.8.1)
+- Unhinged
 
 # _**FNF Trepidation**_
-- Uncertain demise (Coming in 1.8.1)
-- No head red (Coming in 1.8.1)
+- Uncertain demise
+- No head red
 
 
 **All credit for songs, charts and characters goes to their respective mod authors**
