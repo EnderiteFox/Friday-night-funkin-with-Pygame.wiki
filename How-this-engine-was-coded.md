@@ -9,6 +9,6 @@ The main menu is mainly done by using multiple variables to store which option o
 It also has a variable that stores which sub-menu is active  
 When pressing a key, it will check which sub-menu is active, and react accordingly (change the selected option of the current menu for a up or down key, change the current sub-menu for the enter key...)
 
-# The options
+## The options
 
 A dictionnary stores a value for each String corresponding to the name of an option. In the options menu, when interacting with an option, its value will be changed in this dictionnary. When exiting the game, the dictionnary of the options written in a json file, and loaded back at startup
