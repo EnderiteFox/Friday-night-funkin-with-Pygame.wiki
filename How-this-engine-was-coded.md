@@ -1,4 +1,4 @@
-# How the engine was coded
+# How the engine works
 
 This engine was coded when I was still learning programming, so I don't recommand coding like I did in this engine,  
 but I will still explain here how it was coded
